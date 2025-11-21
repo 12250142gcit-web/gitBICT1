@@ -1,0 +1,733 @@
+/* Targets the .swiper class for the main slider container */
+.swiper {
+  /* Sets width to 100% to span the full container */
+  width: 100%;
+  /* Sets a fixed height of 350px for the slider */
+  height: 350px;
+  /* Uses relative positioning for child element positioning */
+  position: relative;
+}
+
+/* Targets the .swiper-wrapper class for the slides container */
+.swiper-wrapper {
+  /* Uses relative positioning for internal elements */
+  position: relative;
+  /* Sets width to 100% to match the parent container */
+  width: 100%;
+  /* Sets height to 100% to fill the parent container */
+  height: 100%;
+  /* Uses flexbox to arrange slides horizontally */
+  display: flex;
+}
+
+/* Targets the .swiper-slide class for individual slides */
+.swiper-slide {
+  /* Prevents the slide from shrinking in the flex container */
+  flex-shrink: 0;
+  /* Sets width to 100% to match the parent container */
+  width: 100%;
+  /* Sets height to 110% to slightly overflow for effect */
+  height: 110%;
+  /* Uses relative positioning for child content */
+  position: relative;
+  /* Applies a 0.5s opacity transition with easing */
+  transition: opacity 0.5s ease;
+  /* Sets a dark blue background color for the slide */
+  background: #1e3a8a;
+}
+
+/* Targets img elements inside .swiper-slide */
+.swiper-slide img {
+  /* Sets image width to 100% to fill the slide */
+  width: 100%;
+  /* Sets image height to 100% to fill the slide */
+  height: 100%;
+  /* Ensures image covers the area while maintaining aspect ratio */
+  object-fit: cover;
+  /* Sets image opacity to 0.8 for a dimmed effect */
+  opacity: 0.8;
+}
+
+/* Targets the active slide with .swiper-slide-active */
+.swiper-slide-active {
+  /* Sets opacity to 1 for the active slide */
+  opacity: 1;
+}
+
+/* Targets non-active slides */
+.swiper-slide:not(.swiper-slide-active) {
+  /* Sets opacity to 0 to hide non-active slides */
+  opacity: 0;
+}
+
+/* Targets the .swiper-pagination class for pagination dots */
+.swiper-pagination {
+  /* Positions pagination absolutely at the bottom */
+  position: absolute;
+  /* Places pagination 10px from the bottom */
+  bottom: 10px;
+  /* Sets width to 100% to span the container */
+  width: 100%;
+  /* Centers pagination dots horizontally */
+  text-align: center;
+}
+
+/* Targets individual pagination bullets */
+.swiper-pagination-bullet {
+  /* Sets bullet width to 8px */
+  width: 8px;
+  /* Sets bullet height to 8px */
+  height: 8px;
+  /* Displays bullets inline for horizontal layout */
+  display: inline-block;
+  /* Makes bullets circular with 50% border radius */
+  border-radius: 50%;
+  /* Sets bullet background color to white */
+  background: #ffffff;
+  /* Sets bullet opacity to 0.5 for a dimmed effect */
+  opacity: 0.5;
+  /* Adds 4px margin between bullets */
+  margin: 0 4px;
+  /* Makes bullets clickable */
+  cursor: pointer;
+}
+
+/* Targets the active pagination bullet */
+.swiper-pagination-bullet-active {
+  /* Sets active bullet background to black */
+  background: #000000;
+  /* Sets active bullet opacity to 1 for prominence */
+  opacity: 1;
+}
+
+/* Targets previous and next navigation buttons */
+.swiper-button-prev,
+.swiper-button-next {
+  /* Positions buttons absolutely within the slider */
+  position: absolute;
+  /* Centers buttons vertically at 50% from the top */
+  top: 50%;
+  /* Sets button width to 27px */
+  width: 27px;
+  /* Sets button height to 25px */
+  height: 25px;
+  /* Adjusts vertical position to account for button height */
+  margin-top: -22px;
+  /* Makes buttons clickable */
+  cursor: pointer;
+  /* Sets background size to 27px width and 44px height */
+  background-size: 27px 44px;
+  /* Centers the background image */
+  background-position: center;
+  /* Prevents background image repetition */
+  background-repeat: no-repeat;
+}
+
+/* Targets the previous navigation button */
+.swiper-button-prev {
+  /* Positions the button 10px from the left */
+  left: 10px;
+  /* Sets the background to a left arrow image */
+  background-image: url("/attached_assets/arrow-left.png");
+}
+
+/* Targets the next navigation button */
+.swiper-button-next {
+  /* Positions the button 10px from the right */
+  right: 10px;
+  /* Sets the background to a right arrow image */
+  background-image: url("/attached_assets/arrow-right.png");
+}
+
+/* Targets anchor tags inside .slider-container */
+.slider-container a {
+  /* Sets maximum width to 1200px for content constraint */
+  max-width: 1200px;
+  /* Centers the anchor horizontally with auto margins */
+  margin: 0 auto;
+  /* Adds 1em padding to all sides */
+  padding: 1em;
+}
+
+/* Targets .slide-content for content overlay on slides */
+.slide-content {
+  /* Positions content absolutely at the bottom-left */
+  position: absolute;
+  /* Places content 80px from the bottom */
+  bottom: 80px;
+  /* Places content 20px from the left */
+  left: 20px;
+  /* Sets text color to white for contrast */
+  color: #ffffff;
+  /* Adds 1em padding to all sides */
+  padding: 1em;
+  /* Applies 4px border radius for rounded corners */
+  border-radius: 4px;
+}
+
+/* Targets h2 elements inside .slide-content */
+.slide-content h2 {
+  /* Sets font size to 20px for prominence */
+  font-size: 20px;
+  /* Adds 0.5em margin below for spacing */
+  margin-bottom: 0.5em;
+  display: flex;
+  justify-content: center;
+  /* Apply the zoom forward animation, repeating infinitely */
+  animation: zoomForward 3s ease-out infinite;
+  /* Optional: Add a delay between animations */
+  animation-delay: 2.2s; /* Total cycle: 0.8s animation + 2.2s delay = 3s */
+}
+
+/* Targets p elements inside .slide-content */
+.slide-content p {
+  /* Sets font size to 1em for readability */
+  font-size: 1em;
+  display: flex;
+  justify-content: center;
+  /* Adds 0.5em margin below for spacing */
+  margin-bottom: 0.5em;
+  /* Apply the zoom forward animation, repeating infinitely */
+  animation: zoomForward 3s ease-out infinite;
+  /* Optional: Add a delay between animations */
+  animation-delay: 2.2s; /* Total cycle: 0.8s animation + 2.2s delay = 3s */
+}
+/* Keyframes for the zoom forward animation */
+@keyframes zoomForward {
+  0% {
+    transform: scale(0.8);
+    opacity: 0.5;
+  }
+  50% {
+    transform: scale(1.05); /* Slight overshoot for effect */
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Targets anchor tags inside .slide-content */
+.slide-content a {
+  /* Uses flexbox to center content */
+  display: flex;
+  /* Centers content horizontally */
+  justify-content: center;
+  /* Sets text color to white */
+  color: #ffffff;
+  /* Adds a 2.5px solid white border */
+  border: 2.5px solid #ffffff;
+  /* Applies 4px border radius for rounded corners */
+  border-radius: 4px;
+  /* Adds padding of 0.5em top/bottom and 2em left/right */
+  padding: 0.5em 2em;
+  /* Sets width to fit content size */
+  width: fit-content;
+  /* Apply infinite scaling animation */
+  animation: pulse 2s ease-in-out infinite;
+}
+.slide-content a:hover {
+  animation: none;
+  transform: scale(1);
+}
+
+/* Targets h3 elements inside .services */
+.services h3 {
+  /* Sets font size to 1.3em for prominence */
+  font-size: 1.3em;
+  /* Adds 40px padding below for spacing */
+  padding-bottom: 40px;
+  /* Adds 1em margin below for additional spacing */
+  margin-bottom: 1em;
+  /* Sets text color to a dark brown shade */
+  color: #75430c;
+  /* Centers the text horizontally */
+  text-align: center;
+}
+
+/* Targets .service-items for service item layout */
+.service-items {
+  /* Sets width to 100% to span the container */
+  width: 100%;
+  /* Uses flexbox for layout */
+  display: flex;
+  /* Distributes items evenly with space around them */
+  justify-content: space-around;
+  /* Adds 1em gap between items */
+  gap: 1em;
+  /* Allows items to wrap to the next line */
+  flex-wrap: wrap;
+}
+
+/* Targets .service-item for individual service items */
+.service-item {
+  /* Centers text within the item */
+  text-align: center;
+}
+
+/* Targets p elements inside .service-item */
+.service-item p {
+  /* Sets font size to 1em for readability */
+  font-size: 1em;
+  /* Adds 1.5em margin above for spacing */
+  margin-top: 1.5em;
+  /* Sets text color to dark brown */
+  color: #75430c;
+}
+
+/* Targets .service-link for service link buttons */
+.service-link {
+  /* Sets background color to a bright yellow */
+  background-color: rgb(237, 237, 16);
+  /* Sets font size to 18px */
+  font-size: 18px;
+  /* Sets text color to a semi-transparent black */
+  color: #080808c7;
+  /* Adds a 1px solid yellow border */
+  border: 1px solid rgb(237, 237, 16);
+  /* Sets width to 100px */
+  width: 100px;
+  /* Sets height to 50px */
+  height: 50px;
+  /* Applies 10px border radius for rounded corners */
+  border-radius: 10px;
+  /* Makes the link clickable */
+  cursor: pointer;
+  /* Floats the link to the right */
+  float: right;
+  /* Adds 20px margin above for spacing */
+  margin-top: 20px;
+  /* Applies 0.3s transitions for transform and background-color */
+  transition: transform 0.3s ease-in-out, background-color 0.3s ease;
+  /* Apply infinite scaling animation */
+  animation: pulse 2s ease-in-out infinite;
+}
+
+/* Targets .service-link on hover */
+.service-link:hover {
+  /* Changes background to a semi-transparent brown */
+  background-color: #75420cb5;
+  /* Scales the element (Note: Invalid transform value, likely a typo) */
+  transform: scale(20 10 10);
+  animation: none;
+  transform: scale(1);
+}
+
+/* Targets .video-grid for video card layout */
+.video-grid {
+  /* Uses CSS Grid for layout */
+  display: grid;
+  /* Creates responsive columns with minimum 450px width */
+  grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+  /* Adds 35px gap between grid items */
+  gap: 35px;
+}
+
+/* Targets .video-card for individual video cards */
+.video-card {
+  /* Uses relative positioning for child elements */
+  position: relative;
+  /* Sets background color to white */
+  background: #ffffff;
+  /* Applies 12px border radius for rounded corners */
+  border-radius: 12px;
+  /* Hides overflow content */
+  overflow: hidden;
+  /* Adds a subtle box shadow for depth */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  /* Applies 0.3s transition for all properties */
+  transition: all 0.3s;
+}
+
+/* Targets img elements inside .video-card */
+.video-card img {
+  /* Positions image absolutely 10px from the top */
+  position: absolute;
+  top: 10px;
+  /* Sets image width to 40px */
+  width: 40px;
+  /* Sets margin-top to 7px */
+  margin-top: 7px;
+}
+
+/* Targets .video-card on hover */
+.video-card:hover {
+  /* Enhances box shadow for hover effect */
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  /* Lifts card 5px upward */
+  transform: translateY(-5px);
+}
+
+/* Targets .video-thumbnail for video thumbnail container */
+.video-thumbnail {
+  /* Uses relative positioning for child elements */
+  position: relative;
+  /* Sets width to 100% to span the container */
+  width: 100%;
+  /* Sets fixed height to 320px */
+  height: 320px;
+  /* Hides overflow content */
+  overflow: hidden;
+  /* Sets background color to light gray */
+  background-color: #ffffff20;
+}
+
+/* Targets img elements inside .video-thumbnail */
+.video-thumbnail img {
+  /* Sets image width to 100% to fill the container */
+  width: 100%;
+  /* Sets image height to 100% to fill the container */
+  height: 100%;
+  /* Ensures image covers area while maintaining aspect ratio */
+  object-fit: cover;
+  /* Applies 0.3s transform transition */
+  transition: transform 0.3s;
+}
+
+/* Targets img inside .video-thumbnail on .video-card hover */
+.video-card:hover .video-thumbnail img {
+  /* Slightly zooms the image by 5% */
+  transform: scale(1.05);
+}
+
+/* Targets .play-button for video play button */
+.play-button {
+  /* Positions button absolutely at center */
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  /* Centers button using translate */
+  transform: translate(-50%, -50%);
+  /* Sets button width to 80px */
+  width: 80px;
+  /* Sets button height to 80px */
+  height: 80px;
+  /* Adds a 2px solid white border */
+  border: 2px solid white;
+  /* Makes button circular with 50% border radius */
+  border-radius: 50%;
+  /* Uses flexbox to center content */
+  display: flex;
+  /* Vertically centers content */
+  align-items: center;
+  /* Horizontally centers content */
+  justify-content: center;
+  /* Sets text/icon color to white */
+  color: #ffffff;
+  /* Sets font size to 1.8rem for icon/text */
+  font-size: 1.8rem;
+  /* Makes button clickable */
+  cursor: pointer;
+  /* Applies 0.3s transition for all properties */
+  transition: all 0.3s;
+  /* Adds a shadow with a brown tint */
+  box-shadow: 0 6px 20px rgba(121, 75, 7, 0.4);
+}
+
+/* Targets .play-button on hover */
+.play-button:hover {
+  /* Adds a semi-transparent black background */
+  background: rgb(0, 0, 0, 0.7);
+  /* Scales button by 10% while maintaining center */
+  transform: translate(-50%, -50%) scale(1.1);
+  /* Enhances shadow for hover effect */
+  box-shadow: 0 8px 25px rgba(121, 75, 7, 0.5);
+}
+
+/* Ensures .video-card spans full container width */
+.video-card {
+  width: 100%;
+}
+
+/* Targets h3 elements inside .video-card */
+.video-card h3 {
+  /* Positions h3 absolutely within the card */
+  position: absolute;
+  top: 10px;
+  left: 20px;
+  /* Adds 25px padding to left and right */
+  padding: 0 25px;
+  /* Sets text color to white */
+  color: rgb(255, 255, 255);
+  /* Sets font size to 1rem */
+  font-size: 1rem;
+  /* Sets font weight to 600 for boldness */
+  font-weight: 600;
+}
+
+/* Targets p elements inside .video-card */
+.video-card p {
+  width: 100%;
+  /* Positions p absolutely within the card */
+  position: absolute;
+  top: 30px;
+  left: 20px;
+  /* Adds 25px padding to left and right */
+  padding: 0 25px;
+  /* Sets text color to white */
+  color: #ffffff;
+}
+
+/* Targets anchor tags inside p elements in .video-card */
+.video-card p a {
+  /* Sets link color to white */
+  color: #ffffff;
+  /* Removes default underline from links */
+  text-decoration: none;
+}
+
+/* Targets h3 elements inside .news */
+.news h3 {
+  /* Sets font size to 1.3em for prominence */
+  font-size: 1.3em;
+  /* Adds 30px padding below for spacing */
+  padding-bottom: 30px;
+  /* Adds 1em margin below for additional spacing */
+  margin-bottom: 1em;
+  /* Sets text color to dark brown */
+  color: #75430c;
+  /* Centers the text horizontally */
+  text-align: center;
+}
+
+/* Targets .news-grid for news article layout */
+.news-grid {
+  /* Uses CSS Grid for layout */
+  display: grid;
+  /* Creates responsive columns with minimum 250px width */
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  /* Adds 2em gap between grid items */
+  gap: 2em;
+}
+
+/* Targets article elements inside .news-grid */
+.news-grid article {
+  /* Adds a 1px solid light gray border */
+  border: 1px solid #d3d3d3;
+  /* Adds 1em padding to all sides */
+  padding: 1em;
+  /* Applies 8px border radius for rounded corners */
+  border-radius: 8px;
+  /* Sets background color to white */
+  background: #ffffff;
+}
+
+/* Targets img elements inside .news-grid */
+.news-grid img {
+  /* Sets image width to 40% of the container */
+  width: 40%;
+  /* Maintains aspect ratio with auto height */
+  height: auto;
+  /* Ensures image covers area while maintaining aspect ratio */
+  object-fit: cover;
+  /* Applies 4px border radius for rounded corners */
+  border-radius: 4px;
+  /* Makes image a block element for centering */
+  display: block;
+  /* Centers image horizontally */
+  margin: 0 auto;
+}
+
+/* Targets h4 elements inside .news-grid */
+.news-grid h4 {
+  /* Sets font size to 1.3em for prominence */
+  font-size: 1.3em;
+  /* Adds 0.5em margin above and below */
+  margin: 0.5em 0;
+  /* Sets text color to dark brown */
+  color: #75430c;
+  display: flex;
+  justify-content: center;
+}
+
+/* Targets anchor tags inside .news-grid */
+.news-grid a {
+  /* Sets link color to green */
+  color: #008000;
+  /* Removes default underline from links */
+  text-decoration: none;
+}
+
+/* Targets anchor tags in .news-grid on hover */
+.news-grid a:hover {
+  /* Changes link color to orange on hover */
+  color: #ffa500;
+  /* Adds underline on hover */
+  text-decoration: underline;
+}
+
+/* Targets p elements inside .news-grid */
+.news-grid p {
+  /* Sets font size to 0.9em for smaller text */
+  font-size: 0.9em;
+  /* Sets text color to a medium gray */
+  color: #666666;
+}
+
+/* Targets .featured for featured content section */
+.featured {
+  /* Adds 2em margin below for spacing */
+  margin-bottom: 2em;
+}
+
+/* Targets .featured-grid for featured items layout */
+.featured-grid {
+  /* Uses CSS Grid for layout */
+  display: grid;
+  /* Creates responsive columns with minimum 400px width */
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  /* Adds 2em gap between grid items */
+  gap: 2em;
+}
+
+/* Targets .featured-item for individual featured items */
+.featured-item {
+  /* Uses flexbox for internal layout */
+  display: flex;
+  /* Vertically centers content */
+  align-items: center;
+  /* Sets background to light gray */
+  background: #f5f5f5;
+  /* Adds 1em padding to all sides */
+  padding: 1em;
+  /* Applies 8px border radius for rounded corners */
+  border-radius: 8px;
+}
+
+/* Targets img elements inside .featured-item */
+.featured-item img {
+  /* Sets image width to 80px */
+  width: 80px;
+  /* Sets image height to 80px */
+  height: 80px;
+  /* Makes image circular with 50% border radius */
+  border-radius: 50%;
+  /* Adds 1em margin to the right */
+  margin-right: 1em;
+  /* Ensures image covers area while maintaining aspect ratio */
+  object-fit: cover;
+}
+
+/* Targets h4 elements inside .featured-item */
+.featured-item h4 {
+  /* Sets text color to dark brown */
+  color: #75430c;
+  /* Adds 0.5em margin below for spacing */
+  margin-bottom: 0.5em;
+}
+
+/* Targets .share elements inside .featured-item */
+.featured-item .share {
+  /* Sets text color to dark brown */
+  color: #75430c;
+  /* Sets font size to 0.9em for smaller text */
+  font-size: 0.9em;
+}
+
+/* Targets .form-element for form elements */
+.form-element {
+  /* Sets width to 100% to span the container */
+  width: 100%;
+}
+
+/* Targets h2 elements inside .feedback-form and .location-info */
+.feedback-form h2,
+.location-info h2 {
+  /* Sets text color to a brown shade */
+  color: #794b07;
+  /* Adds 30px margin below for spacing */
+  margin-bottom: 30px;
+  /* Sets font size to 1.8rem for prominence */
+  font-size: 1.8rem;
+  /* Sets font weight to 700 for boldness */
+  font-weight: 700;
+}
+
+/* Targets h3 elements inside .customer-service */
+.customer-service h3 {
+  /* Uses flexbox to center content */
+  display: flex;
+  /* Centers content horizontally */
+  justify-content: center;
+  /* Sets font size to 1.3em for prominence */
+  font-size: 1.3em;
+  /* Adds 40px padding below for spacing */
+  padding-bottom: 40px;
+  /* Adds 1em margin below for additional spacing */
+  margin-bottom: 1em;
+  /* Sets text color to dark brown */
+  color: #75430c;
+}
+
+/* Targets p elements inside .customer-service */
+.customer-service  p{
+  /* Uses flexbox to center content */
+  display: flex;
+  /* Centers content horizontally */
+  justify-content: center;
+  /* Sets font size to 1em for readability */
+  font-size: 1em;
+  /* Sets line height to 1.6 for better readability */
+  line-height: 1.6;
+  /* Sets text color to dark brown */
+  color: #75430c;
+}
+/* Style all links under the .customer-service section */
+.customer-service a {
+  color: #75430c;          /* Sets brown color for links */
+  text-decoration: none;   /* Removes the underline */
+  font-weight: 600;        /* Makes the text slightly bold */
+}
+
+/* When user hovers over the link */
+.customer-service a:hover {
+  color: #b56a1d;          /* Changes to lighter brown on hover */
+  text-decoration: underline; /* Adds underline on hover */
+}
+/* Targets img elements inside elements with the media-link class */
+.media-link img {
+  /* Applies a 50% border radius to make the image circular */
+  border-radius: 50%;
+  /* Sets the image width to 60 pixels */
+  width: 60px;
+  /* Maintains the image's aspect ratio with automatic height */
+  height: auto;
+  /* Adds a 50-pixel margin to the top of the image */
+  margin-top: 50px;
+}
+
+/* Applies styles when screen width is 768px or smaller */
+@media (max-width: 768px) {
+  /* Targets .swiper for responsive slider height */
+  .swiper {
+    /* Reduces slider height to 300px for smaller screens */
+    height: 300px;
+  }
+
+  /* Targets .service-items for responsive layout */
+  .service-items {
+    /* Changes flex direction to column for stacking */
+    flex-direction: column;
+    /* Centers items horizontally */
+    align-items: center;
+  }
+
+  /* Targets .news-grid for responsive layout */
+  .news-grid {
+    /* Sets grid to single column */
+    grid-template-columns: 1fr;
+  }
+
+  /* Targets .featured-grid for responsive layout */
+  .featured-grid {
+    /* Sets grid to single column */
+    grid-template-columns: 1fr;
+  }
+
+  /* Targets .feedback-location for responsive layout */
+  .feedback-location {
+    /* Changes flex direction to column for stacking */
+    flex-direction: column;
+  }
+}

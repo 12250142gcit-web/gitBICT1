@@ -1,0 +1,135 @@
+/* Targets the body element to apply global styles */
+body {
+  /* Sets default font to Arial or a fallback sans-serif font */
+  font-family: Arial, sans-serif;
+  /* Removes default margin around the body */
+  margin: 0;
+  /* Removes default padding around the body */
+  padding: 0;
+  /* Sets the background color to white */
+  background-color: #ffffff;
+}
+
+/* Comment indicating the start of styles specific to the About page */
+.about-page {
+  /* Sets maximum width to 1200px to constrain content on large screens */
+  max-width: 1200px;
+  /* Adds 2em vertical margin and centers horizontally with auto */
+  margin: 2em auto;
+  /* Adds 1.5em padding to left and right for internal spacing */
+  padding: 0 1.5em;
+}
+
+/* Targets h1 elements inside .about-page for main heading styles */
+.about-page h1 {
+  /* Sets font size to 2.5em for a prominent main heading */
+  font-size: 2.5em;
+  /* Adds 0.5em margin below to separate from content below */
+  margin-bottom: 0.5em;
+  /* Sets text color to black for high contrast */
+  color: #000000;
+}
+
+/* Targets h2 elements inside .about-page for subheading styles */
+.about-page h2 {
+  /* Sets font size to 1.8em for clear visual hierarchy */
+  font-size: 1.8em;
+  /* Adds 1em margin above to separate from preceding content */
+  margin-top: 1em;
+}
+
+/* Targets p elements inside .about-page for paragraph styles */
+.about-page p {
+  /* Sets font size to 1.1em for improved readability */
+  font-size: 1.1em;
+  /* Adds 1.5em margin below for spacing between paragraphs */
+  margin-bottom: 1.5em;
+  /* Sets text color to a dark brown shade for stylistic consistency */
+  color: #75430c;
+}
+
+/* Targets elements with class .about-image for image styling */
+.about-image {
+  /* Makes the image a block element for proper layout */
+  display: block;
+  /* Centers the image horizontally with 20px top/bottom margin */
+  margin: 20px auto;
+  /* Ensures image width does not exceed its container */
+  max-width: 100%;
+  /* Maintains aspect ratio by auto-adjusting height */
+  height: auto;
+}
+
+/* Targets elements with class .caption for image caption styling */
+.caption {
+  /* Centers the caption text horizontally */
+  text-align: center;
+  /* Applies italic style for a traditional caption look */
+  font-style: italic;
+  /* Adds 20px margin below to separate from other content */
+  margin-bottom: 20px;
+}
+
+/* Targets hr elements for horizontal rule styling */
+hr {
+  /* Adds 20px margin above and below the horizontal rule */
+  margin: 20px 0;
+  /* Removes default border to customize it */
+  border: 0;
+  /* Adds a 1px solid light gray line at the top */
+  border-top: 1px solid #ccc;
+}
+
+/* Targets elements with class .vmv-container for layout of vision, mission, values */
+.vmv-container {
+  /* Uses flexbox for horizontal layout */
+  display: flex;
+  /* Distributes child elements evenly with space between them */
+  justify-content: space-between;
+  /* Adds 20px gap between flex items */
+  gap: 20px;
+}
+
+/* Targets elements with classes .vision, .mission, and .core-values for shared styles */
+.vision,
+.mission,
+.core-values {
+  /* Makes each child take equal space in the flex container */
+  flex: 1;
+  /* Adds 10px padding to all sides for internal spacing */
+  padding: 10px;
+}
+
+/* Targets h3 elements for heading styles */
+h3 {
+  /* Centers the heading text horizontally */
+  text-align: center;
+  /* Converts text to uppercase for emphasis */
+  text-transform: uppercase;
+  /* Adds 10px margin below to separate from content */
+  margin-bottom: 10px;
+  /* Sets font size to 20px for prominence */
+  font-size: 20px;
+  /* Sets text color to dark brown to match paragraph styling */
+  color: #75430c;
+}
+
+/* Targets blockquote elements for emphasized quotes */
+blockquote {
+  /* Makes text bold for emphasis */
+  font-weight: bold;
+  /* Sets font size to 1.2em for prominence */
+  font-size: 1.2em;
+  /* Centers the text horizontally */
+  text-align: center;
+  /* Adds 10px margin above and below for spacing */
+  margin: 10px 0;
+}
+
+/* Targets ul elements for unordered list styling */
+ul {
+  /* Sets list style to disc bullets for unordered lists */
+  list-style-type: disc;
+  /* Adds 20px left padding to indent list items */
+  padding-left: 20px;
+}

@@ -1,0 +1,60 @@
+/* Selects elements with classes .about-page, .departments, and .organogram to apply shared styles */
+.about-page,
+.departments,
+.organogram {
+  /* Sets maximum width to 1200px to constrain content width on large screens */
+  max-width: 1200px;
+  /* Adds 2em vertical margin and centers horizontally with auto */
+  margin: 2em auto;
+  /* Adds 1.5em padding to left and right for internal spacing */
+  padding: 0 1.5em;
+}
+
+/* Targets h1 in .about-page and h2 in .departments and .organogram for shared heading styles */
+.about-page h1,
+.departments h2,
+.organogram h2 {
+  /* Sets font size to 1rem for consistent heading size */
+  font-size: 1rem;
+  /* Adds 0.5em margin below headings for spacing */
+  margin-bottom: 0.5em;
+  /* Sets text color to black for high contrast */
+  color: #000000;
+}
+
+/* Targets h1 inside element with ID background for specific styling */
+#background h1 {
+  /* Converts text to uppercase for emphasis */
+  text-transform: uppercase;
+  /* Sets font size to 1rem, matching other headings */
+  font-size: 1rem;
+  /* Centers the heading text horizontally */
+  text-align: center;
+}
+
+/* Targets h2 elements inside .about-page for subheading styles */
+.about-page h2 {
+  /* Sets font size to 1.8em for larger, prominent subheadings */
+  font-size: 1.8em;
+  /* Adds 1em margin above to separate from preceding content */
+  margin-top: 1em;
+}
+
+/* Targets p elements inside .about-page for paragraph styling */
+.about-page p {
+  /* Sets font size to 1.1em for improved readability */
+  font-size: 1.1em;
+  /* Adds 1.5em margin below for spacing between paragraphs */
+  margin-bottom: 1.5em;
+  /* Sets text color to dark gray for contrast and softer appearance */
+  color: #333333;
+}
+
+/* Applies styles when screen width is 768px or smaller (e.g., tablets, phones) */
+@media (max-width: 768px) {
+  /* Targets elements with class .department-grid */
+  .department-grid {
+    /* Sets grid to single column using 1fr for responsive layout */
+    grid-template-columns: 1fr;
+  }
+}

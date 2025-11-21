@@ -1,0 +1,110 @@
+/* Comment indicating styles specific to the Services page */
+.services {
+  /* Centers text horizontally within the section */
+  text-align: center;
+  /* Adds 2em margin to top and bottom for spacing */
+  margin: 2em 0;
+}
+
+/* Targets .categories for category section styling */
+.categories {
+  /* Centers text horizontally */
+  text-align: center;
+  /* Adds 2em margin to top and bottom for spacing */
+  margin: 2em 0;
+}
+
+/* Targets .category-titles for category titles layout */
+.category-titles {
+  /* Uses flexbox for layout */
+  display: flex;
+  /* Distributes titles evenly with space around them */
+  justify-content: space-around;
+  /* Adds 1em margin below for spacing */
+  margin-bottom: 1em;
+}
+
+/* Targets h3 elements inside .category-titles */
+.category-titles h3 {
+  /* Sets font size to 20px for prominence */
+  font-size: 20px;
+  /* Sets text color to a dark brown shade */
+  color: #75430c;
+}
+
+/* Targets .services-grid for service items layout */
+.services-grid {
+  /* Uses CSS Grid for layout */
+  display: grid;
+  /* Creates a 3-column grid with equal widths */
+  grid-template-columns: repeat(3, 1fr);
+  /* Adds 2em gap between grid items */
+  gap: 2em;
+}
+
+/* Targets .service-item for individual service items */
+.service-item {
+  /* Centers text within the item */
+  text-align: center;
+}
+
+/* Targets img elements inside .icon-circle */
+.icon-circle img {
+  /* Sets image width to 80px */
+  width: 80px;
+  /* Sets image height to 80px */
+  height: 80px;
+  /* Sets background color to dark brown */
+  background: #75430c;
+  /* Makes image circular with 50% border radius */
+  border-radius: 50%;
+  /* Uses flexbox to center content */
+  display: flex;
+  /* Vertically centers content */
+  align-items: center;
+  /* Horizontally centers content */
+  justify-content: center;
+  /* Centers image horizontally with 0.5em margin below */
+  margin: 0 auto 0.5em;
+}
+
+/* Targets .icon-circle and img elements for shared styling */
+.icon-circle, img {
+  /* Uses flexbox to center content */
+  display: flex;
+  /* Vertically centers content */
+  align-items: center;
+  /* Horizontally centers content */
+  justify-content: center;
+  /* Centers element horizontally with 0.5em margin below */
+  margin: 0 auto 0.5em;
+}
+
+/* Targets .icon-circle for icon container styling */
+.icon-circle {
+  /* Sets width to 100px */
+  width: 100px;
+  /* Sets height to 100px */
+  height: 100px;
+  /* Sets stroke color to white (likely for SVG icons) */
+  stroke: #ffffff;
+  /* Sets stroke width to 2px (for SVG icons) */
+  stroke-width: 2;
+}
+
+/* Targets p elements inside .service-item */
+.service-item p {
+  /* Sets font size to 1em for readability */
+  font-size: 1em;
+  /* Sets text color to dark brown */
+  color: #75430c;
+}
+
+/* Applies styles for screens 768px or smaller */
+@media (max-width: 768px) {
+  /* Targets img elements inside .bulletin-item */
+  .bulletin-item img {
+    /* Ensures image width does not exceed container */
+    max-width: 100%;
+  }
+}

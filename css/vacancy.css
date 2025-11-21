@@ -1,0 +1,270 @@
+/* Targets .bulletin-section with ID vacancy for styling */
+.bulletin-section#vacancy {
+  /* Sets background color to white */
+  background-color: #fff;
+  /* Adds 20px padding to all sides */
+  padding: 20px;
+}
+
+/* Targets .vacancy-grid for vacancy items layout */
+.vacancy-grid {
+  /* Uses CSS Grid for layout */
+  display: grid;
+  /* Creates a 3-column grid with equal widths */
+  grid-template-columns: repeat(3, 1fr);
+  /* Adds 20px gap between grid items */
+  gap: 20px;
+}
+
+/* Targets .bulletin-item for individual bulletin items */
+.bulletin-item {
+  /* Sets background color to white */
+  background-color: #fff;
+  /* Adds a 1px solid light gray border */
+  border: 1px solid #ddd;
+  /* Applies 5px border radius for rounded corners */
+  border-radius: 5px;
+  /* Hides overflow content */
+  overflow: hidden;
+  /* Adds a subtle box shadow for depth */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  /* Uses flexbox for internal layout */
+  display: flex;
+  /* Arranges content in a vertical column */
+  flex-direction: column;
+  /* Centers items horizontally */
+  align-items: center;
+  /* Aligns text to the left */
+  text-align: left;
+  /* Adds 10px padding to all sides */
+  padding: 10px;
+}
+
+/* Targets .image-wrapper for image containers */
+.image-wrapper {
+  /* Uses relative positioning for child elements */
+  position: relative;
+  /* Sets width to 100% to span the container */
+  width: 100%;
+}
+
+/* Targets img elements inside .image-wrapper */
+.image-wrapper img {
+  /* Sets image width to 100% to fill the container */
+  width: 100%;
+  /* Maintains aspect ratio with auto height */
+  height: auto;
+}
+
+/* Targets .news-badge for news badges */
+.news-badge {
+  /* Positions badge absolutely at top-right */
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  /* Sets background to a dark green */
+  background-color: #005b30;
+  /* Sets text color to white */
+  color: #fff;
+  /* Adds 5px top/bottom and 10px left/right padding */
+  padding: 5px 10px;
+  /* Applies 50px border radius for pill shape */
+  border-radius: 50px;
+  /* Sets font size to 12px for small text */
+  font-size: 12px;
+  /* Sets font weight to bold for emphasis */
+  font-weight: bold;
+}
+
+/* Targets .avatar for avatar styling */
+.avatar {
+  /* Positions avatar 25px above its normal position */
+  margin-top: -25px;
+  /* Ensures avatar appears above other content */
+  z-index: 1;
+  /* Uses flexbox for layout */
+  display: flex;
+  /* Aligns items to the left (Note: justify-items is invalid in flexbox) */
+  justify-items: left;
+  /* Sets width to 50px */
+  width: 50px;
+  /* Sets height to 50px */
+  height: 50px;
+  /* Makes avatar circular with 50% border radius */
+  border-radius: 50%;
+  /* Adds a 2px solid white border */
+  border: 2px solid #fff;
+  /* Sets background to a light gray */
+  background-color: #eee;
+}
+
+/* Targets img elements inside .avatar */
+.avatar img {
+  /* Sets image width to 50px */
+  width: 50px;
+  /* Sets image height to 50px */
+  height: 50px;
+  /* Makes image circular with 50% border radius */
+  border-radius: 50%;
+  /* Adds a 2px solid white border */
+  border: 2px solid #fff;
+  /* Sets background to a light gray */
+  background-color: #eee;
+}
+
+/* Targets h3 elements inside .bulletin-item */
+.bulletin-item h3 {
+  /* Adds 10px margin above and below */
+  margin: 10px 0;
+  /* Sets font size to 18px for prominence */
+  font-size: 18px;
+}
+
+/* Targets img elements inside .bulletin-item */
+.bulletin-item img {
+  /* Sets image width to 200px */
+  width: 200px;
+  /* Maintains aspect ratio with auto height */
+  height: auto;
+}
+
+/* Targets p elements inside .bulletin-item */
+.bulletin-item p {
+  /* Adds 5px margin above and below */
+  margin: 5px 0;
+  /* Sets font size to 14px for readability */
+  font-size: 14px;
+}
+
+/* Targets .bulletin-link for link styling */
+.bulletin-link {
+  /* Sets link color to a green shade */
+  color: #4caf50;
+  /* Removes default underline from links */
+  text-decoration: none;
+  /* Sets font weight to bold for emphasis */
+  font-weight: bold;
+  /* Makes link clickable */
+  cursor: pointer;
+}
+
+/* Targets .bulletin-link on hover */
+.bulletin-link:hover {
+  /* Changes link color to gold on hover */
+  color: #ffd700;
+  /* Adds underline on hover */
+  text-decoration: underline;
+}
+
+/* Targets .meta for metadata styling */
+.meta {
+  /* Sets text color to a medium gray */
+  color: #888;
+  /* Sets font size to 12px for small text */
+  font-size: 12px;
+}
+
+/* Targets .service-items for service items layout */
+.service-items {
+  /* Uses flexbox for layout */
+  display: flex;
+  /* Centers items horizontally */
+  justify-content: center;
+  /* Adds 1em gap between items */
+  gap: 1em;
+  /* Allows items to wrap to the next line */
+  flex-wrap: wrap;
+}
+
+/* Targets h3 elements inside .news */
+.news h3 {
+  /* Sets font size to 2em for prominence */
+  font-size: 2em;
+  /* Adds 1em margin below for spacing */
+  margin-bottom: 1em;
+  /* Sets text color to dark brown */
+  color: #75430c;
+  /* Centers text horizontally */
+  text-align: center;
+}
+
+/* Targets .news-grid for news articles layout */
+.news-grid {
+  /* Uses CSS Grid for layout */
+  display: grid;
+  /* Creates responsive columns with minimum 250px width */
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  /* Adds 2em gap between grid items */
+  gap: 2em;
+}
+
+/* Targets article elements inside .news-grid */
+.news-grid article {
+  /* Adds a 1px solid light gray border */
+  border: 1px solid #e0e0e0;
+  /* Adds 1em padding to all sides */
+  padding: 1em;
+  /* Applies 8px border radius for rounded corners */
+  border-radius: 8px;
+  /* Sets background color to white */
+  background: #fff;
+}
+
+/* Targets img elements inside .news-grid */
+.news-grid img {
+  /* Sets image width to 50% of the container */
+  width: 50%;
+  /* Sets fixed height to 150px */
+  height: 150px;
+  /* Ensures image covers area while maintaining aspect ratio */
+  object-fit: cover;
+  /* Applies 4px border radius for rounded corners */
+  border-radius: 4px;
+  /* Makes image a block element for centering */
+  display: block;
+  /* Centers image horizontally */
+  margin: 0 auto;
+}
+
+/* Targets h4 elements inside .news-grid */
+.news-grid h4 {
+  /* Sets font size to 1.3em for prominence */
+  font-size: 1.3em;
+  /* Adds 0.5em margin above and below */
+  margin: 0.5em 0;
+  /* Sets text color to dark brown */
+  color: #75430c;
+}
+
+/* Targets anchor tags inside .news-grid */
+.news-grid a {
+  /* Sets link color to a forest green */
+  color: #228b22;
+  /* Removes default underline from links */
+  text-decoration: none;
+}
+
+/* Targets anchor tags in .news-grid on hover */
+.news-grid a:hover {
+  /* Changes link color to gold on hover */
+  color: #ffd700;
+  /* Adds underline on hover */
+  text-decoration: underline;
+}
+
+/* Targets p elements inside .news-grid */
+.news-grid p {
+  /* Sets font size to 0.9em for smaller text */
+  font-size: 0.9em;
+  /* Sets text color to a medium gray */
+  color: #666;
+}
+
+/* Applies styles for screens 768px or smaller */
+@media (max-width: 768px) {
+  /* Targets .vacancy-grid for responsive layout */
+  .vacancy-grid {
+    /* Sets grid to a single column */
+    grid-template-columns: 1fr;
+  }
+}

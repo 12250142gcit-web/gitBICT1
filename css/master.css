@@ -1,0 +1,605 @@
+/* Applies global reset and box-sizing to all elements */
+* {
+  /* Removes default margins for all elements */
+  margin: 0;
+  /* Removes default padding for all elements */
+  padding: 0;
+  /* Sets box-sizing to border-box for consistent sizing */
+  box-sizing: border-box;
+}
+
+/* Targets the body element for global styles */
+body {
+  /* Sets a modern sans-serif font stack with system fonts */
+  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Ubuntu,
+    sans-serif;
+  /* Sets base font size to 16px */
+  font-size: 16px;
+  /* Sets line height to 1.6 for readability */
+  line-height: 1.6;
+  /* Sets text color to a dark brown shade */
+  color: #75430c;
+  /* Sets background color to white */
+  background: #ffffff;
+}
+
+/* Targets the .site class for main site container */
+.site {
+  /* Uses flexbox for layout */
+  display: flex;
+  /* Arranges content in a vertical column */
+  flex-direction: column;
+  /* Ensures site takes at least full viewport height */
+  min-height: 100vh;
+  /* Sets maximum width to 1400px for content constraint */
+  max-width: 1400px;
+  /* Centers the container horizontally */
+  margin: 0 auto;
+}
+
+/* Targets all anchor tags for link styling */
+a {
+  /* Sets link color to a dark navy */
+  color: #001f3f;
+  /* Removes default underline from links */
+  text-decoration: none;
+}
+
+/* Targets the header element for site header */
+header {
+  /* Uses flexbox for layout */
+  display: flex;
+  /* Arranges content in a vertical column */
+  flex-direction: column;
+  /* Sets background color to white */
+  background: #ffffff;
+  /* Adds 10px padding to top and bottom */
+  padding: 10px 0;
+  /* Sets width to 100% to span the container */
+  width: 100%;
+}
+
+/* Targets .header-top for top section of header */
+.header-top {
+  /* Uses flexbox for layout */
+  display: flex;
+  /* Vertically aligns items in the center */
+  align-items: center;
+  /* Distributes items with space between them */
+  justify-content: space-between;
+  /* Adds 15px padding to top and bottom */
+  padding: 15px 0;
+  /* Adds a 1px solid light gray bottom border */
+  border-bottom: 1px solid #e0e0e0;
+  /* Sets width to 100% to span the container */
+  width: 100%;
+}
+
+/* Targets .header-left for left section of header */
+.header-left {
+  /* Uses flexbox for layout */
+  display: flex;
+  /* Vertically aligns items in the center */
+  align-items: center;
+}
+
+/* Targets the first img inside an anchor in .header-left */
+.header-left a:first-child img {
+  /* Sets image height to 100px */
+  height: 100px;
+}
+
+/* Targets .button class for button styling */
+.button {
+  /* Sets background color to a dark red */
+  background: #800000;
+  /* Sets text color to white */
+  color: #ffffff;
+  /* Adds padding of 0.6em top/bottom and 2em left/right */
+  padding: 0.6em 1.5em;
+  /* Applies 50px border radius for pill-shaped buttons */
+  border-radius: 50px;
+  /* Sets font weight to 500 for medium boldness */
+  font-weight: 500;
+  /* Applies 0.3s transition for smooth hover effects */
+  transition: 0.3s;
+  /* Centers text horizontally */
+  text-align: center;
+  /* Prevents text wrapping */
+  white-space: nowrap;
+  /* Apply infinite scaling animation */
+  animation: pulse 2s ease-in-out infinite;
+}
+.button img {
+  width: 1.2em;
+  float: left;
+  margin-right: 10px;
+  margin-top: 5px;
+}
+/* Targets .button on hover */
+.button:hover {
+  /* Changes background to a dark brown on hover */
+  background: #75430c;
+  /* Stops the animation and resets scale on hover */
+  animation: none;
+  transform: scale(1);
+}
+/* Keyframes for the pulse animation */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.09);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Targets .dropdown-toggle for dropdown indicator */
+.dropdown-toggle::after {
+  /* Adds a downward arrow as pseudo-element content */
+  content: "▼";
+  /* Sets font size to 0.7em for smaller arrow */
+  font-size: 0.7em;
+  /* Adds 0.5em margin to the left of the arrow */
+  margin-left: 0.5em;
+  /* Aligns arrow vertically with text */
+  vertical-align: middle;
+}
+
+/* Targets .nav-container for navigation bar */
+.nav-container {
+  /* Sets background color to dark brown */
+  background: #75430c;
+  /* Adds 15px padding top/bottom and 25px left/right */
+  padding: 15px 25px;
+  /* Applies 8px border radius for rounded corners */
+  border-radius: 8px;
+  /* Sets width to 100% to span the container */
+  width: 100%;
+}
+
+/* Targets .menu-toggle for mobile menu toggle */
+.menu-toggle {
+  /* Hides the toggle by default */
+  display: none;
+  /* Sets font size to 1.5em for visibility */
+  font-size: 1.5em;
+  /* Makes toggle clickable */
+  cursor: pointer;
+  /* Sets text color to white */
+  color: #ffffff;
+  /* Aligns toggle text to the right */
+  text-align: right;
+}
+
+/* Targets ul elements inside nav for navigation menu */
+nav ul {
+  /* Uses flexbox for layout */
+  display: flex;
+  /* Removes default list styling */
+  list-style: none;
+  /* Distributes items evenly with space around */
+  justify-content: space-around;
+  /* Adds 1.5em gap between items */
+  gap: 1.5em;
+}
+
+/* Targets li elements inside nav */
+nav li {
+  /* Uses relative positioning for submenu positioning */
+  position: relative;
+}
+
+/* Targets .submenu on hover */
+.submenu:hover {
+  /* Changes background to a blue color on hover */
+  background-color: rgb(4, 92, 180);
+}
+
+/* Targets anchor tags inside nav */
+nav a {
+  /* Sets font weight to 500 for medium boldness */
+  font-weight: 500;
+  /* Converts text to uppercase */
+  text-transform: uppercase;
+  /* Adds 0.5em padding to all sides */
+  padding: 0.5em;
+  /* Sets text color to white */
+  color: #ffffff;
+}
+
+/* Targets active anchor tags inside nav */
+nav a.active {
+  /* Sets text color to gold for active state */
+  color: #ffd700;
+  /* Sets font weight to 600 for emphasis */
+  font-weight: 600;
+}
+
+/* Targets nested ul elements inside nav for submenus */
+nav ul ul {
+  /* Hides submenus by default */
+  display: none;
+  /* Positions submenu absolutely below parent */
+  position: absolute;
+  top: 100%;
+  left: 0;
+  /* Sets submenu background to white */
+  background: #ffffff;
+  /* Adds a 1px solid light gray border */
+  border: 1px solid #e0e0e0;
+  /* Adds 1em padding to all sides */
+  padding: 1em;
+  /* Sets minimum width to 200px */
+  min-width: 200px;
+  /* Ensures submenu appears above other content */
+  z-index: 1000;
+}
+
+/* Targets anchor tags inside nested ul in nav */
+nav ul ul a {
+  /* Sets font size to 0.9em for smaller text */
+  font-size: 0.9em;
+  /* Removes uppercase transformation */
+  text-transform: none;
+  /* Sets text color to dark brown */
+  color: #75430c;
+  /* Makes links block-level for full-width clicking */
+  display: block;
+}
+
+/* Targets li elements on hover to show submenus */
+nav li:hover > ul {
+  /* Displays submenu on hover */
+  display: block;
+  /* Sets text color to gray (Note: Likely ineffective on ul) */
+  color: #888;
+}
+
+/* Targets the main element for primary content */
+main {
+  /* Allows main to grow and fill available space */
+  flex: 1;
+  /* Adds 25px padding to left and right */
+  padding: 0 25px;
+}
+
+/* Targets specified sections for consistent spacing */
+.slider-container,
+.services,
+.news,
+.featured,
+.feedback-location,
+.customer-service {
+  /* Adds 40px margin below for section spacing */
+  margin-bottom: 40px;
+  /* Adds 25px padding to top and bottom */
+  padding: 25px 0;
+}
+
+/* Targets the footer element */
+footer {
+  /* Sets width to 100% to span the container */
+  width: 100%;
+  /* Sets background to a light gray */
+  background: #f8f9fa;
+  /* Adds a 1px solid light gray top border */
+  border-top: 1px solid #e0e0e0;
+  /* Centers text horizontally */
+  text-align: center;
+  /* Adds 15px padding to top and bottom */
+  padding: 15px 0;
+}
+
+/* Targets p elements inside footer */
+footer p {
+  /* Sets font size to 0.9em for smaller text */
+  font-size: 0.9em;
+  /* Sets text color to dark brown */
+  color: #75430c;
+}
+
+/* Targets .image-wrapper for image containers */
+.image-wrapper {
+  /* Uses relative positioning for child elements */
+  position: relative;
+  /* Sets width to 100% to span the container */
+  width: 100%;
+}
+
+/* Targets img elements inside .image-wrapper */
+.image-wrapper img {
+  /* Sets image width to 100% to fill the container */
+  width: 100%;
+  /* Maintains aspect ratio with auto height */
+  height: auto;
+}
+
+/* Targets .news-badge for news badges */
+.news-badge {
+  /* Positions badge absolutely at top-right */
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  /* Sets background to a dark green */
+  background-color: #005b30;
+  /* Sets text color to white */
+  color: #ffffff;
+  /* Adds 5px top/bottom and 10px left/right padding */
+  padding: 5px 10px;
+  /* Applies 50px border radius for pill shape */
+  border-radius: 50px;
+  /* Sets font size to 12px for small text */
+  font-size: 12px;
+  /* Sets font weight to bold for emphasis */
+  font-weight: bold;
+}
+
+/* Targets .featured-grid for featured items layout */
+.featured-grid {
+  /* Uses CSS Grid for layout */
+  display: grid;
+  /* Creates responsive columns with minimum 400px width */
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  /* Adds 2em gap between grid items */
+  gap: 2em;
+}
+
+/* Targets .featured-item for individual featured items */
+.featured-item {
+  /* Uses flexbox for internal layout */
+  display: flex;
+  /* Vertically centers content */
+  align-items: center;
+  /* Sets background to a light gray */
+  background: #f8f9fa;
+  /* Adds 1em padding to all sides */
+  padding: 1em;
+  /* Applies 8px border radius for rounded corners */
+  border-radius: 8px;
+}
+
+/* Targets img elements inside .featured-item */
+.featured-item img {
+  /* Sets image width to 80px */
+  width: 80px;
+  /* Sets image height to 80px */
+  height: 80px;
+  /* Makes image circular with 50% border radius */
+  border-radius: 50%;
+  /* Adds 1em margin to the right */
+  margin-right: 1em;
+  /* Ensures image covers area while maintaining aspect ratio */
+  object-fit: cover;
+}
+
+/* Targets h4 elements inside .featured-item */
+.featured-item h4 {
+  /* Sets text color to dark brown */
+  color: #75430c;
+  /* Adds 0.5em margin below for spacing */
+  margin-bottom: 0.5em;
+}
+
+/* Targets .share elements inside .featured-item */
+.featured-item .share {
+  /* Sets text color to dark brown */
+  color: #75430c;
+  /* Sets font size to 0.9em for smaller text */
+  font-size: 0.9em;
+}
+
+/* Targets .feedback-location for feedback and location layout */
+.feedback-location {
+  /* Uses flexbox for layout */
+  display: flex;
+  /* Adds 2em gap between flex items */
+  gap: 2em;
+}
+
+/* Targets .feedback and .location for shared styling */
+.feedback,
+.location {
+  /* Allows each to take equal space in flex container */
+  flex: 1;
+}
+
+/* Targets h3 elements inside .feedback and .location */
+.feedback h3,
+.location h3 {
+  /* Sets font size to 2em for prominence */
+  font-size: 2em;
+  /* Adds 1em margin below for spacing */
+  margin-bottom: 1em;
+  /* Sets text color to dark brown */
+  color: #75430c;
+}
+
+/* Targets form elements inside .feedback */
+.feedback form {
+  /* Uses flexbox for layout */
+  display: flex;
+  /* Arranges form elements in a vertical column */
+  flex-direction: column;
+  /* Adds 1em gap between form elements */
+  gap: 1em;
+}
+
+/* Targets input and textarea elements inside .feedback */
+.feedback input,
+.feedback textarea {
+  /* Adds 0.8em padding to all sides */
+  padding: 0.8em;
+  /* Adds a 1px solid light gray border */
+  border: 1px solid #e0e0e0;
+  /* Applies 4px border radius for rounded corners */
+  border-radius: 4px;
+  /* Sets font size to 1em for consistency */
+  font-size: 1em;
+}
+
+/* Targets textarea elements inside .feedback */
+.feedback textarea {
+  /* Sets height to 150px for sufficient input space */
+  height: 150px;
+}
+
+/* Targets button elements inside .feedback */
+.feedback button {
+  /* Adds 0.8em padding to all sides */
+  padding: 0.8em;
+  /* Sets background to a medium brown */
+  background: #9c5208;
+  /* Sets text color to black */
+  color: #000000;
+  /* Removes default border */
+  border: none;
+  /* Applies 4px border radius for rounded corners */
+  border-radius: 4px;
+  /* Makes button clickable */
+  cursor: pointer;
+  /* Apply infinite scaling animation */
+  animation: pulse 2s ease-in-out infinite;
+}
+
+/* Targets button elements in .feedback on hover */
+.feedback button:hover {
+  /* Changes background to a darker brown */
+  background: #75430c;
+  /* Changes text color to white for contrast */
+  color: #ffffff;
+  animation: none;
+  transform: scale(1);
+}
+
+/* Targets iframe elements inside .location */
+.location iframe {
+  /* Sets width to 100% to span the container */
+  width: 100%;
+  /* Sets height to 400px for map display */
+  height: 400px;
+  /* Removes default border */
+  border: none;
+  /* Applies 8px border radius for rounded corners */
+  border-radius: 8px;
+}
+
+/* Applies styles for screens 768px or smaller */
+@media (max-width: 768px) {
+  /* Targets header for responsive layout */
+  header {
+    /* Changes to vertical column layout */
+    flex-direction: column;
+  }
+
+  /* Targets .header-left for responsive styling */
+  .header-left {
+    /* Sets width to 100% to span the container */
+    width: 100%;
+    /* Centers content horizontally */
+    justify-content: center;
+    /* Adds 15px padding to bottom */
+    padding: 0 0 15px 0;
+  }
+
+  /* Targets .button inside .header-left */
+  .header-left .button {
+    /* Removes left margin */
+    margin-left: 0;
+    /* Adds 10px margin above */
+    margin-top: 10px;
+  }
+
+  /* Targets .nav-container for responsive styling */
+  .nav-container {
+    /* Sets width to 100% to span the container */
+    width: 100%;
+    /* Removes left margin */
+    margin-left: 0;
+  }
+
+  /* Targets .menu-toggle for mobile visibility */
+  .menu-toggle {
+    /* Makes toggle visible */
+    display: block;
+    /* Adds 15px margin to top and bottom */
+    margin: 15px 0;
+    /* Centers toggle text */
+    text-align: center;
+  }
+
+  /* Targets ul elements inside nav */
+  nav ul {
+    /* Hides navigation menu by default */
+    display: none;
+    /* Changes to vertical column layout */
+    flex-direction: column;
+    /* Sets width to 100% to span the container */
+    width: 100%;
+    /* Adds 15px padding to top and bottom */
+    padding: 15px 0;
+    /* Centers menu items */
+    text-align: center;
+  }
+
+  /* Targets ul elements with .show class */
+  nav ul.show {
+    /* Displays menu when .show is applied */
+    display: flex;
+  }
+
+  /* Targets nested ul elements in nav */
+  nav ul ul {
+    /* Removes absolute positioning for mobile */
+    position: static;
+    /* Removes border */
+    border: none;
+    /* Sets background to a light gray */
+    background: #f0f0f0;
+    /* Adds 0.5em padding to top and bottom */
+    padding: 0.5em 0;
+  }
+
+  /* Targets specified grids for single-column layout */
+  .department-grid,
+  .services-grid,
+  .vacancy-grid,
+  .news-grid,
+  .featured-grid {
+    /* Sets grid to single column */
+    grid-template-columns: 1fr;
+  }
+
+  /* Targets specified containers for vertical layout */
+  .category-titles,
+  .vmv-container,
+  .feedback-location {
+    /* Changes to vertical column layout */
+    flex-direction: column;
+  }
+
+  /* Targets .swiper for responsive slider height */
+  .swiper {
+    /* Reduces slider height to 300px */
+    height: 300px;
+  }
+}
+
+/* Applies styles for screens 480px or smaller */
+@media (max-width: 480px) {
+  /* Targets body for smaller font size */
+  body {
+    /* Reduces base font size to 14px */
+    font-size: 14px;
+  }
+
+  /* Targets .header-left for responsive padding */
+  .header-left,
+  .nav-container {
+    /* Reduces padding to 15px left and right */
+    padding: 0 15px;
+  }
+}
